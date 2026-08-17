@@ -11,6 +11,7 @@ import { jsdDocumentProviderFactory } from './docprovider';
 import { disableSavePlugin } from './disablesave';
 import { outputsServicePlugin } from './outputs';
 import { murmur2 } from './murmur2';
+import { widgetRendererRetryPlugin } from './widgetrenderer';
 
 /**
  * Initialization data for the @jupyter-ai-contrib/server-documents extension.
@@ -209,6 +210,7 @@ const plugins: JupyterFrontEndPlugin<unknown>[] = [
   serverCellExecutorPlugin,
   disableSavePlugin,
   jsdDocumentProviderFactory,
+  widgetRendererRetryPlugin,
   // not enabled by default
   outputsServicePlugin
 ];
